@@ -7,7 +7,7 @@
 find .git/objects -type f | wc -l                                                           
        3
 ```
-理由:blob、tree、commitの3つのオブジェクトがあるため。
+理由:READMEファイルが作成されたため、その他のファイルも同時に作成されたと考えられる。
 
 ### A2. kitchen ブランチにいるとき .git/HEAD の中身は？ブランチのファイルの中身は？
 
